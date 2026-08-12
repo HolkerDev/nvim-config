@@ -1,6 +1,17 @@
 return {
   "folke/snacks.nvim",
   opts = {
+    scroll = {
+      animate = {
+        duration = { step = 10, total = 80 },
+        easing = "linear",
+      },
+      animate_repeat = {
+        delay = 100,
+        duration = { step = 5, total = 30 },
+        easing = "linear",
+      },
+    },
     picker = {
       win = {
         input = {
